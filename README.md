@@ -1,5 +1,12 @@
 
 Crea una aplicación de Flutter para una floristería llamada "Florería Ajolote".
+<img width="228" height="394" alt="image" src="https://github.com/user-attachments/assets/99658d99-f38f-412a-8079-f475fe86d00d" />
+<img width="268" height="417" alt="image" src="https://github.com/user-attachments/assets/b06a23e2-620e-4208-b805-17dfce18f660" />
+<img width="246" height="407" alt="image" src="https://github.com/user-attachments/assets/fe8c3bc5-4e1e-44ef-bbd7-9aa6c942a7df" />
+<img width="245" height="411" alt="image" src="https://github.com/user-attachments/assets/4859a353-65d1-41a9-8028-ce58c1fc920a" />
+<img width="253" height="417" alt="image" src="https://github.com/user-attachments/assets/d90cdc92-a365-4817-8810-359cbb5870f8" />
+
+
 
 La aplicación debe tener un Drawer con 4 opciones de navegación: "Inicio", "Flores", "Macetas" y "Cuidado".
 
